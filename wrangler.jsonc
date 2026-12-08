@@ -1,0 +1,9 @@
+
+{
+  "$schema": "https://developers.cloudflare.com/workers/wrangler/config-schema.json",
+  "name": "codestudio",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "."
+  }
+}
