@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CodeStudio - Online IDE</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <h2>⚡ CodeStudio</h2>
+        <button id="themeBtn">🌙</button>
+    </header>
+
+    <main class="container">
+
+        <h1>Code. Run. Create.</h1>
+
+        <p>
+            Your online coding workspace.
+            Code anywhere, anytime.
+        </p>
+
+        <section class="editor">
+
+            <div class="toolbar">
+                <select id="language">
+                    <option>HTML</option>
+                    <option>CSS</option>
+                    <option>JavaScript</option>
+                    <option>Python</option>
+                    <option>C</option>
+                    <option>C++</option>
+                </select>
+
+                <button id="runBtn">▶ Run</button>
+            </div>
+
+            <textarea id="code" spellcheck="false"
+                placeholder="Write your code here..."></textarea>
+
+            <h3>Output</h3>
+
+            <iframe id="output"
+                    title="Code Preview"></iframe>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
